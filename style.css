@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+header { background: #2c3e50; color: #fff; padding: 16px 24px; }
+header h1 { margin: 0; font-size: 1.4rem; }
+main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+
+.dashboard { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+.card { flex: 1; min-width: 200px; background: #fff; padding: 16px; border-radius: 8px;
+        box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.card span { display: block; color: #666; font-size: .9rem; }
+.card strong { font-size: 1.6rem; color: #2c3e50; }
+
+.barra { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.barra input { flex: 1; min-width: 200px; }
+input { padding: 10px; border: 1px solid #ccc; border-radius: 6px; width: 100%; }
+.btn { background: #27ae60; color: #fff; padding: 10px 16px; border: 0; border-radius: 6px;
+       text-decoration: none; cursor: pointer; }
+
+.tabela-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 10px; border-bottom: 1px solid #eee; text-align: left; }
+th { background: #ecf0f1; }
+
+#paginacao { margin-top: 16px; }
+#paginacao button { padding: 8px 12px; margin-right: 4px; border: 1px solid #ccc;
+                    background: #fff; cursor: pointer; border-radius: 4px; }
+#paginacao .ativo { background: #2c3e50; color: #fff; }
+
+form { background: #fff; padding: 20px; border-radius: 8px; display: grid; gap: 12px; }
+label { display: grid; gap: 4px; font-weight: bold; }
+.erro { color: #c0392b; }
